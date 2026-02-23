@@ -1,0 +1,13 @@
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines capable of performing tasks that normally require human intelligence. These tasks include learning from data, understanding natural language, recognizing patterns, solving problems, and making decisions.
+
+AI systems work by using algorithms and large amounts of data to identify patterns and make predictions. Instead of being explicitly programmed for every task, AI models learn from examples and improve their performance over time.
+
+There are different types of Artificial Intelligence. Narrow AI is designed to perform a specific task, such as voice assistants, recommendation systems, or spam detection. General AI refers to machines that can perform any intellectual task that a human can do, but this type of AI does not yet exist.
+
+Machine Learning is a subset of Artificial Intelligence. It enables machines to learn from data without being explicitly programmed. In machine learning, models are trained using historical data to make predictions or decisions on new data.
+
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers. It is commonly used in applications such as image recognition, speech recognition, and natural language processing.
+
+Artificial Intelligence is widely used in real-world applications today. In healthcare, AI helps in disease diagnosis and medical imaging. In finance, it is used for fraud detection and risk analysis. In education, AI-powered tools support personalized learning. In transportation, AI is used in self-driving cars and traffic management systems.
+
+While AI offers many benefits, it also raises ethical concerns such as data privacy, bias, and job displacement. Responsible development and usage of AI are important to ensure that it benefits society as a whole.
